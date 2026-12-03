@@ -7,8 +7,8 @@
   "contact": {
     "name": "Nergiz Rahimzade",
     "title": "Computer Science Student · Front End Developer",
-    "phoneLabel": "(442) 359-2299",
-    "phoneHref": "tel:+14423592299",
+    "phoneLabel": "(442) 339-8345",
+    "phoneHref": "tel:+14423398345",
     "email": "nergisrahimzade123@gmail.com",
     "githubUrl": "https://github.com/nergisRahimzade",
     "githubLabel": "github.com/nergisRahimzade"
@@ -16,7 +16,7 @@
   "experience": [
     {
       "organization": "Irisco Solutions, Istanbul",
-      "dates": "November 2025 - Present",
+      "dates": "November 2025 - June 2026",
       "role": "Front End Developer Intern",
       "bullets": [
         "Develop responsive user interfaces using HTML, CSS, and JavaScript.",
@@ -28,7 +28,7 @@
   "education": [
     {
       "organization": "Cosumnes River College, Sacramento",
-      "dates": "August 2026 - June 2029",
+      "dates": "January 2027 - May 2029",
       "role": "Computer Science Student",
       "bullets": [
         "Transferred here after completing a year of university education in Turkey."
@@ -96,13 +96,57 @@
       ]
     },
     {
-      "name": "Transfer Tracker",
-      "meta": "React, JavaScript, Supabase, Cloudflare Workers, AI | 2026",
+      "name": "JUGAAD",
+      "meta": "Claude, Multi-Agent Systems, Voice AI, Arize | June 2026",
       "bullets": [
-        "Contributed to AI/ML and backend development for an AI-powered transfer planner for California community college students.",
-        "Worked on ASSIST agreement uploads and regeneration of term-by-term roadmaps based on imported articulation agreements.",
-        "Contributed to Supabase authentication and features for adding and storing user data.",
-        "Worked on guardrails for the application's AI features."
+        "Built a voice-powered multi-agent platform at the UC Berkeley AI Hackathon that helps students find resources for food insecurity, housing, financial aid, safety, wellness, and academics.",
+        "Won Best Use of Arize AI out of 400 projects and 1,000+ hackers.",
+        "Implemented agent orchestration, response optimization, persistent chat history, Deepgram speech-to-text/text-to-speech, and the resources dashboard, using a Claude coordinator, Redis vector search, and Browserbase web agents."
+      ]
+    },
+    {
+      "name": "Plainly",
+      "meta": "Gemini, RAG, MongoDB Atlas, AI | Aug 2026",
+      "bullets": [
+        "Built a solo AI app that explains confusing screenshots (bills, error messages, legal documents, insurance letters, forms) in plain language with next steps and warnings.",
+        "Built the full stack: Express + TypeScript backend, React + Vite web client, and Expo/React Native mobile app.",
+        "Used Gemini for vision analysis and embeddings, and MongoDB Atlas Vector Search for semantic search across a user's history. No login is required, and users control document deletion."
+      ]
+    },
+    {
+      "name": "Transfer Tracker",
+      "meta": "Cloudflare, AI, Personalized Plan | Sept 2026",
+      "bullets": [
+        "Built an AI app with a team of four to help California community college students plan their transfer to four-year universities.",
+        "Contributed to AI/ML and backend development: ASSIST agreement uploads, regeneration of term-by-term roadmaps based on imported articulation agreements, Supabase authentication, and storing user data.",
+        "Worked across the frontend, backend, and database layers, including authentication, session management, and scalable infrastructure. Added guardrails against user data leakage and excessive AI API usage.",
+        "Presented as a speaker at the Collective Equity Impact Institute Conference in Anaheim to help secure funding and expand to California's 2.2 million community college students."
+      ]
+    },
+    {
+      "name": "Vouch",
+      "meta": "Fintech, Autonomous AI Agents | Oct 2026",
+      "bullets": [
+        "Built an autonomous AI agent for the CalHacks 13.0 Hyphenate track, handling tax and compliance for corporate events at a company operating in Germany.",
+        "Built a deterministic calculation layer (no LLM math), typed agent tools, and a tamper-evident audit trail. The agent can only draft entries, flag issues, and request approval.",
+        "Added anomaly detectors, a scorer that tests the agent against planted errors, and a human approval loop that escalates uncertain cases."
+      ]
+    },
+    {
+      "name": "Echo",
+      "meta": "Agentic AI, Speech Translation, Accessibility | Nov 2026",
+      "bullets": [
+        "Built an agentic AI system at Capital Hacks 5.0 for people with cerebral palsy and dysarthric speech that learns each user's speaking patterns and translates their speech for others.",
+        "Designed it to output a single option for users with low literacy, supporting Turkish and English.",
+        "Continuing it beyond the hackathon through research and a planned startup."
+      ]
+    },
+    {
+      "name": "Fire Twin",
+      "meta": "3D Simulation, NASA Data, RAG | Nov 2026",
+      "bullets": [
+        "Built a microgravity fire digital twin with a team of three for the NASA Space Apps \"Flame in Freefall\" challenge. Users set oxygen and airflow in a 3D ISS module, and the system detects fires and recommends NASA-cited suppression.",
+        "Built the core AI, backend, and data layers: cleaned NASA combustion data (FLEX, FLEX-2, Saffire-II), used an LLM to extract burn outcomes from reports, and built a multi-agent decision layer."
       ]
     }
   ],
@@ -121,6 +165,8 @@
     "Vercel",
     "Expo Go",
     "FastAPI",
+    "Python",
+    "SQL",
     "Vite",
     "Vibe Coding",
     "Presentation",

@@ -28,5 +28,23 @@
       "description": "A solo hackathon where I built Plainly, an app that lets you upload a confusing screenshot - a bill, error message, legal document, insurance letter, form, or website - and get a plain-English explanation with action items, red flags, and a searchable history that remembers how your uploads connect to each other. I built the full stack solo: an Express + TypeScript backend, a React + TypeScript + Vite web frontend, and an Expo/React Native mobile app sharing the same API. I used Gemini for vision-based document analysis, embeddings, and generating cross-document connections, and MongoDB Atlas Vector Search to store documents and run semantic similarity search in the same database as regular CRUD, powering both the \"connected to your history\" feature and semantic search over past uploads. This was my first solo hackathon and my first time working with vector search and a full multi-client web and mobile setup.",
       "year": "2026",
       "awardsWon": ""
+   },
+   {
+      "name": "CalHacks 13.0",
+      "description": "At CalHacks 13.0 I built Vouch for the Hyphenate track - an autonomous AI agent that handles tax and compliance for corporate events at a (simulated) company operating in Germany. The main challenge was making an autonomous agent safe enough to trust with money. I built a deterministic calculation layer so the LLM never does the math, typed agent tools, and a tamper-evident audit trail, and limited the agent to drafting entries, flagging issues, and requesting approval. I also added anomaly detectors, a scorer that tests the agent against planted errors, and a human approval loop that escalates uncertain cases. I learned how to design an agent around guardrails and verifiable outputs instead of trusting the model's answers.",
+      "year": "2026",
+      "awardsWon": ""
+   },
+   {
+      "name": "Capital Hacks 5.0",
+      "description": "At Capital Hacks 5.0 I built Echo, an agentic AI system for people with cerebral palsy and dysarthric speech. Echo learns each user's speaking patterns and translates their speech into clear words for others, in Turkish and English. Since many users have low literacy, I designed it to output a single option instead of a list of guesses. I'm continuing it beyond the hackathon through research and a planned startup.",
+      "year": "2026",
+      "awardsWon": ""
+   },
+   {
+      "name": "NASA Space Apps Challenge 2026",
+      "description": "For the NASA Space Apps Challenge 2026 \"Flame in Freefall\" challenge, my team of three built Fire Twin - a microgravity fire digital twin of an ISS module. Users set oxygen and airflow in a 3D ISS module, and the system detects fires and recommends NASA-cited suppression actions. I built the core AI, backend, and data layers: I cleaned NASA combustion data (FLEX, FLEX-2, Saffire-II), used an LLM to extract burn outcomes from NASA reports, and built a multi-agent decision layer. I learned how to keep an AI system grounded so that every number it shows can be traced back to an actual NASA test.",
+      "year": "2026",
+      "awardsWon": ""
    }
 ]

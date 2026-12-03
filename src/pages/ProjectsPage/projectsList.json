@@ -128,7 +128,7 @@
   },
   {
     "name": "Transfer Tracker",
-    "description": "An AI-powered transfer planning application that helps California community college students prepare for counselor appointments with a personalized, term-by-term roadmap. Transfer Tracker combines Cal-GETC general education requirements, major preparation, and student-imported ASSIST articulation agreements. My contributions focused on AI/ML and backend development: working on ASSIST agreement uploads and roadmap regeneration based on the imported agreements, authentication using Supabase, adding and storing user data, and guardrails for the AI features. The agreement importer preserves AND-vs-OR course requirements and flags requirements marked No Course Articulated, helping students identify gaps that a generic plan can miss. Its AP credit engine handles separate Cal-GETC, UC, and CSU unit values, exam caps, and area assignments without double-counting credit. Students can edit their roadmap, track completed courses and AP scores, and use an AI assistant. Guest plans save locally, while Google sign-in and Supabase enable account syncing across devices with explicit conflict resolution. Original agreement PDFs are not stored, and the AI API key stays in a Cloudflare Worker. The app supports planning and informed conversations with a counselor; it does not replace academic advising.",
+    "description": "An AI-powered transfer planning application that helps California community college students prepare for counselor appointments with a personalized, term-by-term roadmap. Transfer Tracker combines Cal-GETC general education requirements, major preparation, and student-imported ASSIST articulation agreements. My contributions focused on AI/ML and backend development: working on ASSIST agreement uploads and roadmap regeneration based on the imported agreements, authentication using Supabase, adding and storing user data, and guardrails for the AI features. The agreement importer preserves AND-vs-OR course requirements and flags requirements marked No Course Articulated, helping students identify gaps that a generic plan can miss. Its AP credit engine handles separate Cal-GETC, UC, and CSU unit values, exam caps, and area assignments without double-counting credit. Students can edit their roadmap, track completed courses and AP scores, and use an AI assistant. Guest plans save locally, while Google sign-in and Supabase enable account syncing across devices with explicit conflict resolution. Original agreement PDFs are not stored, and the AI API key stays in a Cloudflare Worker. The app supports planning and informed conversations with a counselor; it does not replace academic advising. I also presented Transfer Tracker as a speaker at the Collective Equity Impact Institute Conference in Anaheim to help secure funding and expand it to California's 2.2 million community college students.",
     "techStack": [
       "AI",
       "React",
@@ -141,5 +141,58 @@
     ],
     "date": "2026",
     "githubRepoLink": "https://github.com/BreezyAGD/TransferTracker"
+  },
+  {
+    "name": "Vouch",
+    "description": "Vouch is an autonomous AI agent built for the CalHacks 13.0 Hyphenate track that works as the event tax accountant on the finance team of a (simulated) company operating in Germany. It decides the German tax treatment of every company event - deductibility, VAT, and employees' taxable benefits - keeps each person's yearly totals, and never files or pays anything without approval. The core design rule is that the agent gathers facts and chooses permitted actions, while code owns the calculations and controls. I built a deterministic calculation layer with exact decimal arithmetic (no LLM math), typed agent tools, and a tamper-evident audit trail. The agent can only draft entries, flag issues, and request approval. I also added anomaly detectors, a scorer that tests the agent against scenarios with planted errors, and a human approval loop that escalates uncertain cases - approving a case requires a reason, and filing, paying tax, and running payroll stay outside the agent entirely. Every run has its own database and a replayable timeline, so you can see exactly why the agent made each decision.",
+    "techStack": [
+      "AI",
+      "Autonomous AI Agents",
+      "Claude",
+      "Python",
+      "Fintech",
+      "Audit Trail",
+      "Human-in-the-Loop"
+    ],
+    "date": "2026",
+    "githubRepoLink": "https://github.com/nergisRahimzade/Vouch"
+  },
+  {
+    "name": "Echo",
+    "description": "Echo is an agentic AI built at Capital Hacks 5.0 for people with cerebral palsy and dysarthric speech. It learns how one specific person speaks - through enrollment phrases they record - and then translates their speech into clear words for the people around them, in Turkish and English. Because many users have low literacy, Echo is designed to output a single best option instead of a list of guesses to choose from, and a helper can correct sentences so the agent keeps learning that person's speaking patterns. The app is a Next.js + TypeScript PWA that works on a phone or laptop, backed by a FastAPI service that combines Whisper speech recognition with sound matching against the user's own recordings, Claude for the agent, MongoDB Atlas for storage, and ElevenLabs for voice. I'm continuing Echo beyond the hackathon through research and a planned startup.",
+    "techStack": [
+      "Agentic AI",
+      "Speech Recognition",
+      "Accessibility",
+      "Claude",
+      "Whisper",
+      "Groq API",
+      "ElevenLabs",
+      "Next.js",
+      "TypeScript",
+      "FastAPI",
+      "Python",
+      "MongoDB Atlas"
+    ],
+    "date": "2026",
+    "githubRepoLink": "https://github.com/nergisRahimzade/Echo"
+  },
+  {
+    "name": "Fire Twin",
+    "description": "Fire Twin is a fire-safety digital twin of an ISS lab module built with a team of three for the NASA Space Apps Challenge 2026 \"Flame in Freefall\" challenge. Users set the cabin conditions (material, oxygen, airflow, pressure) in a 3D ISS module and ignite a fire; Fire Twin predicts whether the fire keeps burning, which smoke detector trips and when (in microgravity smoke drifts with the airflow instead of rising), and recommends the suppression action that NASA data supports. Every verdict comes from a model trained on NASA microgravity combustion test results and links back to the tests it rests on. I built the core AI, backend, and data layers: cleaning NASA combustion data (FLEX, FLEX-2, Saffire-II), using an LLM to extract burn outcomes from NASA reports, and building a multi-agent decision layer where an analyst, a suppression strategist, a safety & evidence critic, and a report writer each call only their own tools. The design principle is that tools compute and the LLM only writes words - every LLM answer is checked, and if it contains a number or test ID that wasn't in its input, it is discarded.",
+    "techStack": [
+      "AI",
+      "Multi-Agent Systems",
+      "RAG",
+      "NASA Data",
+      "3D Simulation",
+      "Machine Learning",
+      "Gemini",
+      "Python",
+      "FastAPI",
+      "React"
+    ],
+    "date": "2026",
+    "githubRepoLink": "https://github.com/ota-afk/FireTwin"
   }
 ]
